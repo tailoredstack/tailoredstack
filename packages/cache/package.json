@@ -28,8 +28,8 @@
   ],
   "peerDependencies": {
     "effect": "catalog:",
-    "ioredis": "^6.0.0",
-    "vitest": "^5.1.0"
+    "ioredis": "^6.1.0",
+    "vitest": "^5.1.2"
   },
   "peerDependenciesMeta": {
     "effect": {
@@ -51,15 +51,15 @@
     "lint:fix": "biome check --write src test e2e vitest.config.ts vitest.e2e.config.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@effect/vitest": "catalog:",
-    "@testcontainers/redis": "^12.2.1",
-    "@testcontainers/valkey": "^12.2.1",
-    "@types/node": "^26.6.6",
+    "@testcontainers/redis": "^12.2.2",
+    "@testcontainers/valkey": "^12.2.2",
+    "@types/node": "^26.6.11",
     "effect": "catalog:",
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.1.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "author": "Jose Ederango Jr",
   "repository": {
